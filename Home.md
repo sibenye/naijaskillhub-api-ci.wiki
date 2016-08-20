@@ -19,7 +19,19 @@ I am assuming you have MySql database tool installed, like dbVisualizer or MySql
 ###Create Tables
 The table scripts are found in this folder ``database_scripts/tables/``. One at a time copy the sql scripts from each table file and run in your database tool. Copy from the files in this order;
 
-1 access_table.sql
+1. access_table.sql
+2. apikeys_table.sql
+3. categories_table.sql
+4. credentialtypes_table.sql
+5. userattributes_table.sql
+6. users_table.sql
+7. usersessions_table.sql
+8. userstandardcredentials_table.sql
+9. usergenericcredentials_table.sql
+10. userattributevalues_table.sql
+11. portfolios_table.sql
+12. portfolios_videos_link_table.sql
+13. portfolios_images_link_table.sql
 
 
 
