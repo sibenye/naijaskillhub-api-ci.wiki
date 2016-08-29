@@ -30,7 +30,8 @@ I am assuming you have MySql database tool installed, like dbVisualizer or MySql
 12. portfolios_videos_link_table.sql
 13. portfolios_images_link_table.sql
 
-
+###Confirm Successfull installation
+To confirm you've done everything right go to http://localhost/naijaskillhub-api/
 
 ##API Security
 NaijaSkillHub API uses api-keys to give access. An api-key can be mapped to one or more ip addresses. Also security can further be enforced by giving an api-key access to one or more controller methods.
