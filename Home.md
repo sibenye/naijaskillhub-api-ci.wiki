@@ -13,11 +13,8 @@ Then cd into the project folder and then run composer install
     $ cd naijaskillhub-api
     $ composer install
 
-###Setup Database
-I am assuming you have MySql database tool installed, like dbVisualizer or MySql Workbench. To create the database copy the sql script in this file``database_scripts/database_creation.sql`` and run it in your database tool.
-
-###Create Tables
-The table scripts are found in this folder ``database_scripts/tables/``. One at a time copy the sql scripts from each table file and run in your database tool. Copy from the files in this order;
+###Setup Local Database
+I am assuming you have MySql database tool installed, like dbVisualizer or MySql Workbench. To create the database and it's objects copy the sql scripts in this folder``db_init_scripts/`` and run it in your database tool. You would have to run them in the following order;
 
 1. access_table.sql
 2. apikeys_table.sql
