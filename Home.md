@@ -41,4 +41,5 @@ To confirm you've done everything right go to http://localhost/naijaskillhub-api
 NaijaSkillHub API uses api-keys to give access. An api-key can be mapped to one or more ip addresses. Also security can further be enforced by giving an api-key access to one or more controller methods.
 
 The api-key is passed as a custom header. The custom header name is "NSH-API-KEY". See Example below
-    curl -X GET -H "NSH-API-KEY: 84840f64e35842d6a7527c24ff80bc03" -H "Cache-Control: no-cache" -H "Postman-Token: 27e0a255-1914-9204-5217-4a48876147bc" "http://localhost/naijaskillhub-api/admin/categories"
+
+``curl -X GET -H "NSH-API-KEY: 84840f64e35842d6a7527c24ff80bc03" -H "Cache-Control: no-cache" -H "Postman-Token: 27e0a255-1914-9204-5217-4a48876147bc" "http://localhost/naijaskillhub-api/admin/categories"``
