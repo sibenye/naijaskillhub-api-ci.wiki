@@ -1,4 +1,4 @@
-#Welcome to the naijaskillhub wiki!
+#Welcome to the naijaskillhub API wiki!
 
 ##About
 
