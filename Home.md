@@ -42,4 +42,5 @@ NaijaSkillHub API uses api-keys to give access. An api-key can be mapped to one 
 
 The api-key is passed as a custom header. The custom header name is "NSH-API-KEY". See Example below
 
+`curl -X GET -H "NSH-API-KEY: 84840f64e35842d6a7527c24ff80bc03" "http://localhost/naijaskillhub-api/admin/categories"`
 ``curl -X GET -H "NSH-API-KEY: 84840f64e35842d6a7527c24ff80bc03" "http://localhost/naijaskillhub-api/admin/categories"``
