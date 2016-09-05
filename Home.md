@@ -30,6 +30,10 @@ I am assuming you have MySql database tool installed, like dbVisualizer or MySql
 12. portfolios_videos_link_table.sql
 13. portfolios_images_link_table.sql
 
+###Make Sure Unit Tests Pass
+While in the root folder "naijaskillhub-api", run
+``./application/tests/phpunit.sh``
+
 ###Confirm Successfull installation
 To confirm you've done everything right go to http://localhost/naijaskillhub-api/
 
