@@ -1,6 +1,8 @@
-#Welcome to the naijaskillhub API wiki!
+#Welcome to the Naijaskillhub API wiki!
 
 ##About
+Naijaskillhub API is the api layer for the Naijaskillhub frontend UI.
+It exposes endpoints for creating and managing Users and their portfolios.
 
 ##Getting Started With Development
 ###Download Project
