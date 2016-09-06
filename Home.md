@@ -10,9 +10,9 @@ To begin working on the API first download the project
 
 Then cd into the project folder and then run the following commands
 
-    $ cd naijaskillhub-api
-    $ composer install
-    $ npm install apidoc -g
+    cd naijaskillhub-api
+    composer install
+    npm install apidoc -g
 
 ###Setup Local Database
 I am assuming you have MySql database tool installed, like dbVisualizer or MySql Workbench. To create the database and it's objects copy the sql scripts in this folder``db_init_scripts/`` and run it in your database tool. You would have to run them in the following order;
