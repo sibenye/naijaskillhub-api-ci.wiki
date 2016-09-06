@@ -8,10 +8,11 @@ To begin working on the API first download the project
 
 ``git clone https://github.com/sibenye/naijaskillhub-api.git``
 
-Then cd into the project folder and then run composer install
+Then cd into the project folder and then run the following commands
 
     $ cd naijaskillhub-api
     $ composer install
+    $ npm install apidoc -g
 
 ###Setup Local Database
 I am assuming you have MySql database tool installed, like dbVisualizer or MySql Workbench. To create the database and it's objects copy the sql scripts in this folder``db_init_scripts/`` and run it in your database tool. You would have to run them in the following order;
@@ -43,3 +44,8 @@ NaijaSkillHub API uses api-keys to give access. An api-key can be mapped to one 
 The api-key is passed as a custom header. The custom header name is "NSH-API-KEY". See Example below
 
     curl -X GET -H "NSH-API-KEY: 840f64e35842d6a7527c24ff80b" "http://localhost/naijaskillhub-api/admin/categories"
+
+##InLine Documentation
+This project uses <a href="http://apidocjs.com/">APIDOC inline documentation</a> to generate the documentation for each endpoint.
+
+Whenever you add/modify/delete the inline documentation run ``apidoc`` before committing your changes.
